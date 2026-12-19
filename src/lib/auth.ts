@@ -109,3 +109,5 @@ if (typeof setInterval === 'function') {
   // 不阻止 Node 进程退出
   if (typeof timer.unref === 'function') timer.unref();
 }
+
+// Trigger a fresh Cloudflare deployment.
